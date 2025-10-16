@@ -4,7 +4,7 @@
 <p data-start="336" data-end="415">这是一个在原项目基础上扩展的 OpenClash 配置方案，<br data-start="366" data-end="369">
 专为 <strong data-start="372" data-end="389">SmartDNS 深度整合</strong> 与 <strong data-start="392" data-end="408">BT/PT 下载兼容优化</strong> 而设计。</p>
 <p data-start="417" data-end="486">本项目旨在让 OpenClash 运行更加高效、稳定、智能，<br data-start="447" data-end="450">
-同时兼顾国内外 DNS 分流、追踪器（Tracker）可用性与隐私保护。</p>
+同时兼顾国内外 DNS 分流、追踪器（Tracker）可用性，同时支持广告过滤来实现隐私保护。</p>
 <hr data-start="488" data-end="491">
 <h2 data-start="493" data-end="503">⚙️ 主要特色</h2>
 <h3 data-start="505" data-end="528">🧩 1. SmartDNS 深度整合</h3>
@@ -16,7 +16,7 @@
 <p data-start="572" data-end="601">实现 CN / Non-CN 域名分组、测速、缓存策略</p>
 </li>
 <li data-start="602" data-end="638">
-<p data-start="604" data-end="638">支持 DoH / DoT / DoQ / DoH3 协议混合上游</p>
+<p data-start="604" data-end="638">支持 DoH / DoT 协议混合上游</p>
 </li>
 <li data-start="639" data-end="678">
 <p data-start="641" data-end="678">可选择“最快 IP”、“最快响应”模式，自定义 fallback 策略</p>
