@@ -1,3 +1,5 @@
+
+<img width="1373" height="2015" alt="PixPin_2025-10-16_12-15-35" src="https://github.com/user-attachments/assets/d1804c6c-6236-441c-bac8-367294d19288" />
 # 🧩 SmartDNS 设置方案
 
 本章节讲解 SmartDNS 设置方案。
