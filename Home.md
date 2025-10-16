@@ -103,8 +103,6 @@ IPv6 设置方案 | IPv6 优雅启用与前缀委托配置
 <p data-start="1731" data-end="1748">所有参与测试、优化与反馈的用户</p>
 </li>
 </ul>
-<hr data-start="1750" data-end="1753">
-
 🛰️ 仓库信息
 
 仓库地址： https://github.com/levi882/Custom_OpenClash_Rules_SmartDNS_PT
