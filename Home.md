@@ -55,7 +55,7 @@
 <p data-start="1027" data-end="1063">适配 iStoreOS 24.10.x、OpenWrt 23.05+</p>
 </li>
 <li data-start="1064" data-end="1098">
-<p data-start="1066" data-end="1098">完全兼容 Docker 环境、x86_64 平台与多网口架构</p>
+<p data-start="1066" data-end="1098">完全适配固件带 Docker 环境、x86_64 平台与多网口架构</p>
 </li>
 <li data-start="1099" data-end="1144">
 <p data-start="1101" data-end="1144">可配合 SmartDNS 插件 UI、OpenClash Dashboard 使用</p>
