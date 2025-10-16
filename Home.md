@@ -104,55 +104,6 @@ IPv6 设置方案 | IPv6 优雅启用与前缀委托配置
 </li>
 </ul>
 <hr data-start="1750" data-end="1753">
-<h2 data-start="1755" data-end="1766">🛰️ 仓库信息</h2>
-<p data-start="1768" data-end="2010"><strong data-start="1768" data-end="1777">仓库地址：</strong> <a data-start="1778" data-end="1904" class="decorated-link" rel="noopener" target="_new" href="https://github.com/levi882/Custom_OpenClash_Rules_SmartDNS_PT">https://github.com/levi882/Custom_OpenClash_Rules_SmartDNS_PT<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a><br data-start="1904" data-end="1907">
-<strong data-start="1907" data-end="1916">同步上游：</strong> <a data-start="1917" data-end="2010" class="decorated-link" rel="noopener" target="_new" href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom_OpenClash_Rules</a></p><!--EndFragment-->
-</body>
-</html>🧭 欢迎访问 Levi 的 Custom_OpenClash_Rules Wiki
-
-这是一个在原项目基础上扩展的 OpenClash 配置方案，
-专为 SmartDNS 深度整合 与 BT/PT 下载兼容优化 而设计。
-
-本项目旨在让 OpenClash 运行更加高效、稳定、智能，
-同时兼顾国内外 DNS 分流、追踪器（Tracker）可用性与隐私保护。
-
-⚙️ 主要特色
-🧩 1. SmartDNS 深度整合
-
-SmartDNS 与 OpenClash 协同工作，精确控制域名解析路径
-
-实现 CN / Non-CN 域名分组、测速、缓存策略
-
-支持 DoH / DoT / DoQ / DoH3 协议混合上游
-
-可选择“最快 IP”、“最快响应”模式，自定义 fallback 策略
-
-🌀 2. BT/PT Tracker 兼容增强
-
-优化 Tracker 域名匹配规则（GeoSite:category-public-tracker）
-
-提供直连优先策略，确保 DHT/Tracker 不受代理干扰
-
-兼容主流客户端（qBittorrent、Transmission、aria2）
-
-Fake-IP Filter 模式，防止局域网 Tracker 错误解析
-
-🧠 3. 自定义规则体系
-
-GEOIP / GEOSITE / DOMAIN-KEYWORD 三层匹配逻辑
-
-自动同步上游规则仓库（可选）
-
-支持独立分组规则导入（如 BT、Game、Media、AI 等）
-
-🧰 4. 适配与环境
-
-适配 iStoreOS 24.10.x、OpenWrt 23.05+
-
-完全兼容 Docker 环境、x86_64 平台与多网口架构
-
-可配合 SmartDNS 插件 UI、OpenClash Dashboard 使用
-
 
 🛰️ 仓库信息
 
