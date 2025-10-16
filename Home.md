@@ -153,38 +153,6 @@ GEOIP / GEOSITE / DOMAIN-KEYWORD 三层匹配逻辑
 
 可配合 SmartDNS 插件 UI、OpenClash Dashboard 使用
 
-📘 教程索引
-章节	内容简介
-OpenClash 设置方案
-	基础配置与最佳实践
-SmartDNS 优化指南
-	CN/Non-CN 分流、测速、DoH 组策略
-BT/PT 兼容方案
-	Tracker、Fake-IP Filter、直连优化
-IPv6 设置方案
-	IPv6 优雅启用与前缀委托配置
-故障排除
-	常见问题与性能调优
-附录：规则同步与维护
-	自动同步上游、仓库更新策略
-💡 项目说明
-
-本仓库基于 Aethersailor 原版规则仓库二次开发
-
-去除部分弃用功能（如无插件广告拦截）
-
-增加 SmartDNS 与 Tracker 兼容特性
-
-所有配置与示例均基于实际使用环境验证
-
-🪶 致谢
-
-原作者 [Aethersailor](https://github.com/Aethersailor)
- 提供基础规则框架
-
-OpenClash / SmartDNS 官方团队的长期支持
-
-所有参与测试、优化与反馈的用户
 
 🛰️ 仓库信息
 
