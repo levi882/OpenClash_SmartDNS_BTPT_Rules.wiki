@@ -62,18 +62,27 @@
 </li>
 </ul>
 <hr data-start="1146" data-end="1149">
-<h2 data-start="1151" data-end="1161">📘 教程索引</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-章节 | 内容简介
--- | --
-OpenClash 设置方案 | 基础配置与最佳实践
-SmartDNS 优化指南 | CN/Non-CN 分流、测速、DoH 组策略
-BT/PT 兼容方案 | Tracker、Fake-IP Filter、直连优化
-IPv6 设置方案 | IPv6 优雅启用与前缀委托配置
-故障排除 | 常见问题与性能调优
-附录：规则同步与维护 | 自动同步上游、仓库更新策略
+<h2>📘 教程索引</h2>
+<table>
+  <thead>
+    <tr><th>章节</th><th>内容简介</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OpenWrt 设置方案</td>
+      <td><a href="https://github.com/levi882/OpenClash_SmartDNS_BTPT_Rules/wiki/1.OpenWrt%E2%80%90%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88">查看详细内容</a></td>
+    </tr>
+    <tr>
+      <td>OpenClash 设置方案</td>
+      <td><a href="https://github.com/levi882/OpenClash_SmartDNS_BTPT_Rules/wiki/2.OpenClash%E2%80%90%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88">查看详细内容</a></td>
+    </tr>
+    <tr>
+      <td>SmartDNS 设置方案</td>
+      <td><a href="https://github.com/levi882/OpenClash_SmartDNS_BTPT_Rules/wiki/3.SmartDNS-%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88">查看详细内容</a></td>
+    </tr>
+  </tbody>
+</table>
 
-</div></div>
 <hr data-start="1485" data-end="1488">
 <h2 data-start="1490" data-end="1500">💡 项目说明</h2>
 <ul data-start="1502" data-end="1612">
