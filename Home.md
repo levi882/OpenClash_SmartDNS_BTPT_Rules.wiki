@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="289" data-end="334">🧭 欢迎访问 Levi 的 OpenClash_SmartDNS_BTPT_Rules Wiki</h2>
+<!--StartFragment--><h2 data-start="289" data-end="334">🧭 欢迎访问 OpenClash_SmartDNS_BTPT_Rules Wiki</h2>
 <p data-start="336" data-end="415">这是一个在原项目基础上扩展的 OpenClash 配置方案，<br data-start="366" data-end="369">
 专为 <strong data-start="372" data-end="389">SmartDNS 深度整合</strong> 与 <strong data-start="392" data-end="408">BT/PT 下载兼容优化</strong> 而设计。</p>
 <p data-start="417" data-end="486">本项目旨在让 OpenClash 运行更加高效、稳定、智能，<br data-start="447" data-end="450">
