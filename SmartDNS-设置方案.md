@@ -68,12 +68,16 @@ https://raw.githubusercontent.com/levi882/Custom_OpenClash_Rules/main/rule/Game_
 
 https://raw.githubusercontent.com/levi882/Custom_OpenClash_Rules/main/rule/Steam_CDN_smartdns.txt
 
-前俩个类型选择smartdns配置文件（/etc/smartdns/conf.d），后面选择域名列表（/etc/smartdns/domain-set)
+前俩个广告过滤类型选择smartdns配置文件（/etc/smartdns/conf.d），后面选择域名列表（/etc/smartdns/domain-set)
 
 <img width="1593" height="753" alt="PixPin_2025-10-16_12-25-39" src="https://github.com/user-attachments/assets/86fa4eeb-4991-4312-8f0c-d63edf29251b" />
 <img width="790" height="795" alt="PixPin_2025-10-16_12-26-20" src="https://github.com/user-attachments/assets/2183e43e-c3ef-4678-894c-b7cc36c6c80a" />
 
 然后在域名规则列表里面选择应用规则到CN服务器组
+
+广告过滤在设置-高级设置里面,如图所示添加设置：
+
+<img width="825" height="197" alt="PixPin_2025-10-16_12-41-05" src="https://github.com/user-attachments/assets/f4e880c9-f614-4966-ac10-fb54938eee97" />
 
 openclash覆写设置里面设定代理：
 
